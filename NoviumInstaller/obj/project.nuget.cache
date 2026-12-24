@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "rVOUe4obhGx9q51WMIrnXn4MQsTYVhN13x7FtFrqdHZUwLj6ehG+x2FWtL+vCAzcZiZW59Co7EcvWasDgpIkCw==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\zekec\\Downloads\\NoviumLauncher\\Source\\NoviumInstaller\\NoviumInstaller.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\zekec\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.31\\microsoft.net.illink.tasks.8.0.31.nupkg.sha512",
+    "C:\\Users\\zekec\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.31\\microsoft.netcore.app.runtime.win-x64.8.0.31.nupkg.sha512",
+    "C:\\Users\\zekec\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.31\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.31.nupkg.sha512",
+    "C:\\Users\\zekec\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.31\\microsoft.aspnetcore.app.runtime.win-x64.8.0.31.nupkg.sha512"
+  ],
+  "logs": []
+}

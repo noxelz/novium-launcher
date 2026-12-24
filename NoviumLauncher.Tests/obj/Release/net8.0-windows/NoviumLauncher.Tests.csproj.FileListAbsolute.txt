@@ -1,0 +1,14 @@
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.AssemblyInfoInputs.cache
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.AssemblyInfo.cs
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.csproj.CoreCompileInputs.cache
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\bin\Release\net8.0-windows\NoviumLauncher.Tests.exe
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\bin\Release\net8.0-windows\NoviumLauncher.Tests.deps.json
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\bin\Release\net8.0-windows\NoviumLauncher.Tests.runtimeconfig.json
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\bin\Release\net8.0-windows\NoviumLauncher.Tests.dll
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\bin\Release\net8.0-windows\NoviumLauncher.Tests.pdb
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.dll
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\refint\NoviumLauncher.Tests.dll
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.pdb
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\NoviumLauncher.Tests.genruntimeconfig.cache
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher.Tests\obj\Release\net8.0-windows\ref\NoviumLauncher.Tests.dll

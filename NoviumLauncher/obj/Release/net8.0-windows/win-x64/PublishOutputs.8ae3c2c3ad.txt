@@ -1,0 +1,2 @@
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher\publish\NoviumLauncher.pdb
+C:\Users\zekec\Downloads\NoviumLauncher\Source\NoviumLauncher\publish\NoviumLauncher.exe

@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- A console harness for the launcher's non-UI logic. It is not part of the
+       shipped launcher: it compiles the same Core sources directly so the code
+       under test is the code that ships. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>NoviumLauncher.Tests</AssemblyName>
+    <RootNamespace>NoviumLauncher.Tests</RootNamespace>
+    <PlatformTarget>x64</PlatformTarget>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <!-- Pulls in the Windows Desktop framework reference, which is where
+         ProtectedData (DPAPI) lives - the same one the launcher compiles against. -->
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\NoviumLauncher\Core\*.cs" />
+    <Compile Include="..\NoviumLauncher\GlobalUsings.cs" />
+  </ItemGroup>
+
+</Project>
