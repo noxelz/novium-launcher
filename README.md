@@ -39,7 +39,7 @@ Having public source code gives users an additional way to independently review 
 - **Website:** https://novium.win
 - **Launcher Download:** https://novium.win/download
 - **Catalog:** https://novium.win/catalog
-- **Discord:** [INSERT DISCORD INVITE]
+- **Discord:** https://discord.gg/TUTN6mbBhz
 
 ## ⚠️ Disclaimer
 
